@@ -1,33 +1,33 @@
 {
   "sub_clash.txt": {
-    "sources": 9,
-    "proxies_before_dedup": 5081,
-    "merged": 1601,
+    "sources": 16,
+    "proxies_before_dedup": 1485,
+    "merged": 1238,
     "truncated": true,
     "per_protocol": {
-      "ss": 408,
-      "vless": 664,
-      "trojan": 88,
-      "hysteria2": 86,
-      "anytls": 10,
-      "hysteria": 5,
-      "vmess": 266,
-      "http": 54,
-      "ssr": 2,
-      "socks5": 18
+      "vmess": 283,
+      "vless": 660,
+      "ss": 171,
+      "trojan": 43,
+      "anytls": 7,
+      "http": 56,
+      "hysteria2": 4,
+      "socks5": 13,
+      "ssr": 1
     }
   },
   "sub_v2ray.txt": {
-    "sources": 65,
-    "nodes_before_dedup": 58697,
+    "sources": 33,
+    "nodes_before_dedup": 32324,
     "merged": 2000,
     "truncated": true,
     "per_protocol": {
-      "ss": 502,
-      "vmess": 321,
-      "vless": 914,
-      "trojan": 208,
-      "hysteria2": 55
+      "hysteria2": 77,
+      "vmess": 102,
+      "ssr": 61,
+      "trojan": 277,
+      "vless": 1153,
+      "ss": 330
     }
   }
 }
