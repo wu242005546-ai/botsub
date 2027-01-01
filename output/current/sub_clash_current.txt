@@ -1,6 +1,11 @@
+https://raw.githubusercontent.com/kzeng/free-proxy-airport/main/docs/clash.yaml
+https://raw.githubusercontent.com/kzeng/free-proxy-airport/main/output/clash.yaml
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/iran/clash.yaml
 https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/meta/clash.yaml
+https://raw.githubusercontent.com/Komeiji6/Clash-config/main/cmfa-merged-config.yaml
 https://raw.githubusercontent.com/lemonnova/free-clash-nodes/main/gemini/gemini.yaml
+https://raw.githubusercontent.com/li5bo5/Oracle-Clash-Config/main/Oracle.yaml
+https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/Best-Results/clash.yaml
 https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml
 https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/fxrj.yaml
 https://raw.githubusercontent.com/Barabama/FreeNodes/main/nodes/cfmem.yaml
